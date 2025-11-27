@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>หน้าแนะนำตัว — ชื่อของคุณ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a;
+      --card:#0b1220aa;
+      --accent1:#7c3aed;
+      --accent2:#06b6d4;
+      --glass: rgba(255,255,255,0.04);
+      --text:#e6eef8;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans Thai',sans-serif;background:linear-gradient(180deg,#07102a 0%, #081228 50%, #061428 100%);color:var(--text);-webkit-font-smoothing:antialiased}
+    .container{max-width:1000px;margin:36px auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .dot{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav a{color:rgba(230,238,248,0.8);text-decoration:none;margin-left:18px;font-weight:600}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:0 6px 20px rgba(2,6,23,0.6);backdrop-filter: blur(6px)}
+
+    .hero{display:flex;gap:24px;align-items:center}
+    .hero .left{flex:1}
+    .hero h1{font-size:32px;margin:0 0 6px 0}
+    .hero p.lead{margin:0 0 16px 0;color:rgba(230,238,248,0.85)}
+    .cta{display:inline-block;padding:10px 16px;border-radius:10px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;text-decoration:none;font-weight:700;margin-right:10px}
+    .secondary{display:inline-block;padding:9px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);color:rgba(230,238,248,0.9);text-decoration:none}
+
+    .profile-pic{width:160px;height:160px;border-radius:14px;flex-shrink:0;background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));display:flex;align-items:center;justify-content:center;font-size:18px}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:16px}
+    .skills{display:flex;flex-direction:column;gap:12px}
+    .skill{display:flex;justify-content:space-between;align-items:center}
+    .bar{height:10px;background:var(--glass);border-radius:999px;width:100%;margin-left:12px;overflow:hidden}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent1),var(--accent2));border-radius:999px}
+
+    .portfolio{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .port-item{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:10px}
+
+    form label{display:block;margin-bottom:6px;font-weight:600}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--text);resize:vertical}
+    form button{margin-top:10px;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent1),var(--accent2));border:none;color:white;font-weight:700}
+
+    footer{margin-top:18px;text-align:center;color:rgba(230,238,248,0.6);font-size:13px}
+
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.hero{flex-direction:column;align-items:flex-start}.profile-pic{width:120px;height:120px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="dot">ย</div>
+        <div>
+          <div style="font-weight:700">phongsathon ounsakon</div>
+          <div style="font-size:12px;color:rgba(230,238,248,0.6)">นักพัฒนา / นักออกแบบ / ผู้สร้าง</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">เกี่ยวกับ</a>
+        <a href="#skills">ทักษะ</a>
+        <a href="#portfolio">ผลงาน</a>
+        <a href="#contact">ติดต่อ</a>
+      </nav>
+    </header>
+
+    <section class="card hero">
+      <div class="left">
+        <h1>สวัสดีครับผมชื่อ <span style="color:var(--accent2)">พงษ์ศธร อุ่นสากล</span></h1>
+       
+        <a class="cta" href="#contact">ติดต่อผม</a>
+        <a class="secondary" href="#portfolio">ดูผลงาน</a>
+        <div style="margin-top:12px;color:rgba(230,238,248,0.7)">อาศัยอยู่ที่: สกลนคร &nbsp;•&nbsp; ประสบการณ์: ไมมี &nbsp;•&nbsp; ภาษา: ไทย, อังกฤษ</div>
+      </div>
+      <div class="profile-pic">
+        <img width="160" src="data:image/jpeg;base64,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" alt="">
+      </div>
+    </section>
+
+    <div class="grid">
+      <div>
+        <section id="about" class="card">
+          <h3>เกี่ยวกับผม</h3>
+          <p>ผมสนใจการพัฒนาเว็บฟรอนต์เอนด์ การออกแบบ UI/UX และการสร้างผลิตภัณฑ์ที่ใช้งานได้จริง</p>
+        </section>
+
+        
+
+        
+      </div>
+
+      <aside>
+        <section class="card">
+          <h4>ข้อมูลสั้น</h4>
+          <p style="margin:6px 0 0 0">อีเมล: phongsathon.un67@snru.ac.th <br>โทร: 0101416186<br></p>
+        </section>
+
+        
+
+        <section class="card">
+          <h4>โซเชียล</h4>
+          <p style="margin:6px 0 0 0">Facebook · Instagram</p>
+        </section>
+      </aside>
+    </div>
+
+    
+</body>
+</html>
